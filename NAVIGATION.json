@@ -1,0 +1,1136 @@
+{
+  "entry_point": "INDEX.md",
+  "scope": "EXAM-SCOPE.md",
+  "patterns": "PATTERNS.md",
+  "tutorial_index": "QUESTIONS.md",
+  "topics": [
+    {
+      "topic": "Greeks and hedging",
+      "aliases": [
+        "gamma",
+        "vega",
+        "delta",
+        "OTC",
+        "ET option",
+        "neutral",
+        "rebalance",
+        "d1",
+        "N prime",
+        "theta",
+        "rho"
+      ],
+      "method": "topic-greeks.md",
+      "worked": [
+        "exam-01.md"
+      ],
+      "tutorial": "T05"
+    },
+    {
+      "topic": "Implied volatility and strategy packages",
+      "aliases": [
+        "implied volatility",
+        "IV",
+        "smile",
+        "smirk",
+        "VIX",
+        "payoff table",
+        "butterfly",
+        "straddle",
+        "strangle",
+        "slope jumps",
+        "Package A",
+        "Package B"
+      ],
+      "method": "topic-strategies.md",
+      "worked": [
+        "exam-02.md"
+      ],
+      "tutorial": "T06"
+    },
+    {
+      "topic": "Binomial option valuation",
+      "aliases": [
+        "CRR",
+        "risk neutral",
+        "backward induction",
+        "node",
+        "American",
+        "early exercise",
+        "time step",
+        "Monte Carlo"
+      ],
+      "method": "topic-binomial.md",
+      "worked": [
+        "exam-03.md"
+      ],
+      "tutorial": "T07"
+    },
+    {
+      "topic": "Exotic option valuation",
+      "aliases": [
+        "step-up strike",
+        "Ironbark",
+        "barrier",
+        "Asian",
+        "lookback",
+        "binary",
+        "basket",
+        "reset call",
+        "path dependence"
+      ],
+      "method": "topic-exotics.md",
+      "worked": [
+        "exam-03.md",
+        "worked-t08-q14.md"
+      ],
+      "tutorial": "T08"
+    },
+    {
+      "topic": "Credit default swaps",
+      "aliases": [
+        "CDS",
+        "protection buyer",
+        "risk duration",
+        "risky duration",
+        "survival",
+        "default",
+        "recovery",
+        "spread",
+        "upfront",
+        "basis points"
+      ],
+      "method": "topic-cds.md",
+      "worked": [
+        "exam-04.md"
+      ],
+      "tutorial": "T09"
+    },
+    {
+      "topic": "Interest rate swaps",
+      "aliases": [
+        "IRS",
+        "BBSW",
+        "floating payer",
+        "fixed payer",
+        "swap rate",
+        "reset",
+        "coupon bond",
+        "cash flow risk",
+        "market value risk"
+      ],
+      "method": "topic-irs.md",
+      "worked": [
+        "worked-t10-q09.md"
+      ],
+      "tutorial": "T10"
+    },
+    {
+      "topic": "Value at Risk and Expected Shortfall",
+      "aliases": [
+        "VaR",
+        "ES",
+        "historical simulation",
+        "parametric",
+        "fractional tail",
+        "variance covariance",
+        "worst case",
+        "diversification",
+        "back-test"
+      ],
+      "method": "topic-var-es.md",
+      "worked": [
+        "exam-05.md",
+        "worked-t11-q06.md"
+      ],
+      "tutorial": "T11"
+    }
+  ],
+  "practice_questions": [
+    {
+      "question": 1,
+      "marks": 11,
+      "working": "exam-01.md",
+      "original_pages": [
+        2,
+        3
+      ],
+      "source": "source-E26.pdf#page=2"
+    },
+    {
+      "question": 2,
+      "marks": 12,
+      "working": "exam-02.md",
+      "original_pages": [
+        4,
+        5,
+        6
+      ],
+      "source": "source-E26.pdf#page=4"
+    },
+    {
+      "question": 3,
+      "marks": 7,
+      "working": "exam-03.md",
+      "original_pages": [
+        7,
+        8
+      ],
+      "source": "source-E26.pdf#page=7"
+    },
+    {
+      "question": 4,
+      "marks": 8,
+      "working": "exam-04.md",
+      "original_pages": [
+        9,
+        10
+      ],
+      "source": "source-E26.pdf#page=9"
+    },
+    {
+      "question": 5,
+      "marks": 12,
+      "working": "exam-05.md",
+      "original_pages": [
+        11,
+        12,
+        13
+      ],
+      "source": "source-E26.pdf#page=11"
+    }
+  ],
+  "tutorial_questions": [
+    {
+      "source_id": "T05",
+      "question": 1,
+      "task": "Applications of Greeks",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T05.pdf#page=1"
+    },
+    {
+      "source_id": "T05",
+      "question": 2,
+      "task": "Definitions and partial derivatives",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T05.pdf#page=1"
+    },
+    {
+      "source_id": "T05",
+      "question": 3,
+      "task": "Hedge frequency and trading frictions",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T05.pdf#page=1"
+    },
+    {
+      "source_id": "T05",
+      "question": 4,
+      "task": "Infer delta from premium curves",
+      "original_pages": [
+        2
+      ],
+      "reference": "source-T05.pdf#page=2"
+    },
+    {
+      "source_id": "T05",
+      "question": 5,
+      "task": "Call-versus-put delta curves",
+      "original_pages": [
+        2,
+        3
+      ],
+      "reference": "source-T05.pdf#page=2"
+    },
+    {
+      "source_id": "T05",
+      "question": 6,
+      "task": "Compute delta, gamma and vega from option terms",
+      "original_pages": [
+        3
+      ],
+      "reference": "source-T05.pdf#page=3"
+    },
+    {
+      "source_id": "T05",
+      "question": 7,
+      "task": "Aggregate call and put delta, then hedge with shares",
+      "original_pages": [
+        3,
+        4
+      ],
+      "reference": "source-T05.pdf#page=3"
+    },
+    {
+      "source_id": "T05",
+      "question": 8,
+      "task": "Compute three Greeks and build a three-way neutral hedge",
+      "original_pages": [
+        4,
+        5,
+        6
+      ],
+      "reference": "source-T05.pdf#page=4"
+    },
+    {
+      "source_id": "T05",
+      "question": 9,
+      "task": "Dynamic delta hedge across two dates",
+      "original_pages": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "reference": "source-T05.pdf#page=6"
+    },
+    {
+      "source_id": "T05",
+      "question": 10,
+      "task": "Option hedge for gamma followed by shares",
+      "original_pages": [
+        9
+      ],
+      "reference": "source-T05.pdf#page=9"
+    },
+    {
+      "source_id": "T05",
+      "question": 11,
+      "task": "Compare numerical gamma across strikes and maturities",
+      "original_pages": [
+        10
+      ],
+      "reference": "source-T05.pdf#page=10"
+    },
+    {
+      "source_id": "T05",
+      "question": 12,
+      "task": "Read a vega curve and explain its peak",
+      "original_pages": [
+        10,
+        11
+      ],
+      "reference": "source-T05.pdf#page=10"
+    },
+    {
+      "source_id": "T05",
+      "question": 13,
+      "task": "Theta signs for dividend-free calls and puts",
+      "original_pages": [
+        11,
+        12
+      ],
+      "reference": "source-T05.pdf#page=11"
+    },
+    {
+      "source_id": "T06",
+      "question": 1,
+      "task": "Define implied volatility",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T06.pdf#page=1"
+    },
+    {
+      "source_id": "T06",
+      "question": 2,
+      "task": "Explain equity volatility smirk",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T06.pdf#page=1"
+    },
+    {
+      "source_id": "T06",
+      "question": 3,
+      "task": "Price an OTC option from listed implied volatilities",
+      "original_pages": [
+        1,
+        2
+      ],
+      "reference": "source-T06.pdf#page=1"
+    },
+    {
+      "source_id": "T06",
+      "question": 4,
+      "task": "Verify a candidate implied volatility",
+      "original_pages": [
+        2
+      ],
+      "reference": "source-T06.pdf#page=2"
+    },
+    {
+      "source_id": "T06",
+      "question": 5,
+      "task": "Implied volatility and same-strike call/put price checks",
+      "original_pages": [
+        2,
+        3,
+        4
+      ],
+      "reference": "source-T06.pdf#page=2"
+    },
+    {
+      "source_id": "T06",
+      "question": 6,
+      "task": "Identify the four building blocks",
+      "original_pages": [
+        5
+      ],
+      "reference": "source-T06.pdf#page=5"
+    },
+    {
+      "source_id": "T06",
+      "question": 7,
+      "task": "Effect of stock on payoff slope",
+      "original_pages": [
+        5
+      ],
+      "reference": "source-T06.pdf#page=5"
+    },
+    {
+      "source_id": "T06",
+      "question": 8,
+      "task": "Effect of a short call on payoff slope",
+      "original_pages": [
+        5
+      ],
+      "reference": "source-T06.pdf#page=5"
+    },
+    {
+      "source_id": "T06",
+      "question": 9,
+      "task": "Identify a change between payoff packages",
+      "original_pages": [
+        5,
+        6
+      ],
+      "reference": "source-T06.pdf#page=5"
+    },
+    {
+      "source_id": "T06",
+      "question": 10,
+      "task": "Why investors combine components",
+      "original_pages": [
+        6
+      ],
+      "reference": "source-T06.pdf#page=6"
+    },
+    {
+      "source_id": "T06",
+      "question": 11,
+      "task": "Starting payoff and gradient, strikes and payoff table",
+      "original_pages": [
+        7,
+        8
+      ],
+      "reference": "source-T06.pdf#page=7"
+    },
+    {
+      "source_id": "T06",
+      "question": 12,
+      "task": "Draw four payoff packages",
+      "original_pages": [
+        8,
+        9,
+        10
+      ],
+      "reference": "source-T06.pdf#page=8"
+    },
+    {
+      "source_id": "T06",
+      "question": 13,
+      "task": "Payoff table and diagram for a strangle",
+      "original_pages": [
+        11
+      ],
+      "reference": "source-T06.pdf#page=11"
+    },
+    {
+      "source_id": "T06",
+      "question": 14,
+      "task": "Bull spread for a moderate increase",
+      "original_pages": [
+        12
+      ],
+      "reference": "source-T06.pdf#page=12"
+    },
+    {
+      "source_id": "T06",
+      "question": 15,
+      "task": "Strategy for a narrow trading range",
+      "original_pages": [
+        12
+      ],
+      "reference": "source-T06.pdf#page=12"
+    },
+    {
+      "source_id": "T06",
+      "question": 16,
+      "task": "Cost comparison by diagram and dominance",
+      "original_pages": [
+        13,
+        14,
+        15
+      ],
+      "reference": "source-T06.pdf#page=13"
+    },
+    {
+      "source_id": "T06",
+      "question": 17,
+      "task": "Recover building blocks from an observed payoff",
+      "original_pages": [
+        15,
+        16,
+        17
+      ],
+      "reference": "source-T06.pdf#page=15"
+    },
+    {
+      "source_id": "T06",
+      "question": 18,
+      "task": "Draw and tabulate a multi-component payoff",
+      "original_pages": [
+        17,
+        18
+      ],
+      "reference": "source-T06.pdf#page=17"
+    },
+    {
+      "source_id": "T06",
+      "question": 19,
+      "task": "Large-move trading view and trade-off",
+      "original_pages": [
+        18
+      ],
+      "reference": "source-T06.pdf#page=18"
+    },
+    {
+      "source_id": "T06",
+      "question": 20,
+      "task": "Alternative component representations of Q17 payoff",
+      "original_pages": [
+        19,
+        20
+      ],
+      "reference": "source-T06.pdf#page=19"
+    },
+    {
+      "source_id": "T07",
+      "question": 1,
+      "task": "What defines a numerical method",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T07.pdf#page=1"
+    },
+    {
+      "source_id": "T07",
+      "question": 2,
+      "task": "Basic binomial valuation assumptions",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T07.pdf#page=1"
+    },
+    {
+      "source_id": "T07",
+      "question": 3,
+      "task": "Fill one-step up and down stock nodes",
+      "original_pages": [
+        2
+      ],
+      "reference": "source-T07.pdf#page=2"
+    },
+    {
+      "source_id": "T07",
+      "question": 4,
+      "task": "Compute the risk-neutral up probability",
+      "original_pages": [
+        2
+      ],
+      "reference": "source-T07.pdf#page=2"
+    },
+    {
+      "source_id": "T07",
+      "question": 5,
+      "task": "Infer risk-neutral probabilities from stock nodes",
+      "original_pages": [
+        3
+      ],
+      "reference": "source-T07.pdf#page=3"
+    },
+    {
+      "source_id": "T07",
+      "question": 6,
+      "task": "One-step option valuation",
+      "original_pages": [
+        4
+      ],
+      "reference": "source-T07.pdf#page=4"
+    },
+    {
+      "source_id": "T07",
+      "question": 7,
+      "task": "Use prescribed branches and rates",
+      "original_pages": [
+        4
+      ],
+      "reference": "source-T07.pdf#page=4"
+    },
+    {
+      "source_id": "T07",
+      "question": 8,
+      "task": "Fill a partially specified two-step European put",
+      "original_pages": [
+        5
+      ],
+      "reference": "source-T07.pdf#page=5"
+    },
+    {
+      "source_id": "T07",
+      "question": 9,
+      "task": "Compare one- and three-step European call values with the analytical benchmark",
+      "original_pages": [
+        6,
+        7,
+        8
+      ],
+      "reference": "source-T07.pdf#page=6"
+    },
+    {
+      "source_id": "T07",
+      "question": 10,
+      "task": "Choose early exercise at an American put node",
+      "original_pages": [
+        9
+      ],
+      "reference": "source-T07.pdf#page=9"
+    },
+    {
+      "source_id": "T07",
+      "question": 11,
+      "task": "Price an American put by backward induction",
+      "original_pages": [
+        9,
+        10,
+        11
+      ],
+      "reference": "source-T07.pdf#page=9"
+    },
+    {
+      "source_id": "T07",
+      "question": 12,
+      "task": "Interpret the risk-neutral up probability",
+      "original_pages": [
+        11
+      ],
+      "reference": "source-T07.pdf#page=11"
+    },
+    {
+      "source_id": "T07",
+      "question": 13,
+      "task": "How trees handle early exercise",
+      "original_pages": [
+        11
+      ],
+      "reference": "source-T07.pdf#page=11"
+    },
+    {
+      "source_id": "T07",
+      "question": 14,
+      "task": "Two-step tree with alternative exercise and dividend assumptions",
+      "original_pages": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "reference": "source-T07.pdf#page=11"
+    },
+    {
+      "source_id": "T07",
+      "question": 15,
+      "task": "Infer parameters from a one-step setup",
+      "original_pages": [
+        15
+      ],
+      "reference": "source-T07.pdf#page=15"
+    },
+    {
+      "source_id": "T08",
+      "question": 1,
+      "task": "Identify a lookback contract",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T08.pdf#page=1"
+    },
+    {
+      "source_id": "T08",
+      "question": 2,
+      "task": "Identify an Asian contract",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T08.pdf#page=1"
+    },
+    {
+      "source_id": "T08",
+      "question": 3,
+      "task": "Up-and-out trigger and payoff",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T08.pdf#page=1"
+    },
+    {
+      "source_id": "T08",
+      "question": 4,
+      "task": "Identify path-independent exotics",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T08.pdf#page=1"
+    },
+    {
+      "source_id": "T08",
+      "question": 5,
+      "task": "Fixed and floating lookback payoffs by path",
+      "original_pages": [
+        2,
+        3,
+        4
+      ],
+      "reference": "source-T08.pdf#page=2"
+    },
+    {
+      "source_id": "T08",
+      "question": 6,
+      "task": "One-step Asian call",
+      "original_pages": [
+        5
+      ],
+      "reference": "source-T08.pdf#page=5"
+    },
+    {
+      "source_id": "T08",
+      "question": 7,
+      "task": "Two-step Asian put with path averages",
+      "original_pages": [
+        5,
+        6
+      ],
+      "reference": "source-T08.pdf#page=5"
+    },
+    {
+      "source_id": "T08",
+      "question": 8,
+      "task": "Down-and-in barrier call with non-recombining paths",
+      "original_pages": [
+        7,
+        8
+      ],
+      "reference": "source-T08.pdf#page=7"
+    },
+    {
+      "source_id": "T08",
+      "question": 9,
+      "task": "Binary call by formula and tree",
+      "original_pages": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "reference": "source-T08.pdf#page=9"
+    },
+    {
+      "source_id": "T08",
+      "question": 10,
+      "task": "OTC exotics and matching an exposure to an exotic",
+      "original_pages": [
+        13
+      ],
+      "reference": "source-T08.pdf#page=13"
+    },
+    {
+      "source_id": "T08",
+      "question": 11,
+      "task": "Down-and-out call and in/out decomposition",
+      "original_pages": [
+        14,
+        15
+      ],
+      "reference": "source-T08.pdf#page=14"
+    },
+    {
+      "source_id": "T08",
+      "question": 12,
+      "task": "Basket value, weights, volatility and tree",
+      "original_pages": [
+        16,
+        17,
+        18
+      ],
+      "reference": "source-T08.pdf#page=16"
+    },
+    {
+      "source_id": "T08",
+      "question": 13,
+      "task": "American Asian put and path-specific early exercise",
+      "original_pages": [
+        19,
+        20,
+        21
+      ],
+      "reference": "source-T08.pdf#page=19"
+    },
+    {
+      "source_id": "T08",
+      "question": 14,
+      "task": "Reset call with path-specific strike and vanilla comparison",
+      "original_pages": [
+        21,
+        22,
+        23
+      ],
+      "reference": "source-T08.pdf#page=21"
+    },
+    {
+      "source_id": "T09",
+      "question": 1,
+      "task": "CDS as credit protection",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T09.pdf#page=1"
+    },
+    {
+      "source_id": "T09",
+      "question": 2,
+      "task": "Reference entity terminology",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T09.pdf#page=1"
+    },
+    {
+      "source_id": "T09",
+      "question": 3,
+      "task": "What qualifies as a reference event",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T09.pdf#page=1"
+    },
+    {
+      "source_id": "T09",
+      "question": 4,
+      "task": "Cash versus physical settlement",
+      "original_pages": [
+        1,
+        2
+      ],
+      "reference": "source-T09.pdf#page=1"
+    },
+    {
+      "source_id": "T09",
+      "question": 5,
+      "task": "Full CDS valuation, breakeven spread and price",
+      "original_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "reference": "source-T09.pdf#page=2"
+    },
+    {
+      "source_id": "T09",
+      "question": 6,
+      "task": "CDS spread and bond credit spread intuition",
+      "original_pages": [
+        6
+      ],
+      "reference": "source-T09.pdf#page=6"
+    },
+    {
+      "source_id": "T09",
+      "question": 7,
+      "task": "Drivers of risky duration",
+      "original_pages": [
+        6
+      ],
+      "reference": "source-T09.pdf#page=6"
+    },
+    {
+      "source_id": "T09",
+      "question": 8,
+      "task": "Spread sensitivity per unit of duration and notional",
+      "original_pages": [
+        6,
+        7
+      ],
+      "reference": "source-T09.pdf#page=6"
+    },
+    {
+      "source_id": "T09",
+      "question": 9,
+      "task": "Mark-to-market CDS hedge and bond value",
+      "original_pages": [
+        7,
+        8
+      ],
+      "reference": "source-T09.pdf#page=7"
+    },
+    {
+      "source_id": "T09",
+      "question": 10,
+      "task": "Why the market quotes breakeven spreads",
+      "original_pages": [
+        8
+      ],
+      "reference": "source-T09.pdf#page=8"
+    },
+    {
+      "source_id": "T09",
+      "question": 11,
+      "task": "Fill survival/default columns and price a CDS",
+      "original_pages": [
+        9,
+        10
+      ],
+      "reference": "source-T09.pdf#page=9"
+    },
+    {
+      "source_id": "T09",
+      "question": 12,
+      "task": "Interpret risky duration",
+      "original_pages": [
+        10
+      ],
+      "reference": "source-T09.pdf#page=10"
+    },
+    {
+      "source_id": "T09",
+      "question": 13,
+      "task": "Protection seller mark-to-market with an assumed duration",
+      "original_pages": [
+        10,
+        11
+      ],
+      "reference": "source-T09.pdf#page=10"
+    },
+    {
+      "source_id": "T10",
+      "question": 1,
+      "task": "Reference rate terminology",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T10.pdf#page=1"
+    },
+    {
+      "source_id": "T10",
+      "question": 2,
+      "task": "Quarterly BBSW payments and net direction",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T10.pdf#page=1"
+    },
+    {
+      "source_id": "T10",
+      "question": 3,
+      "task": "Match loan and swap cash flows",
+      "original_pages": [
+        1,
+        2
+      ],
+      "reference": "source-T10.pdf#page=1"
+    },
+    {
+      "source_id": "T10",
+      "question": 4,
+      "task": "Borrower risk-type transformation",
+      "original_pages": [
+        2
+      ],
+      "reference": "source-T10.pdf#page=2"
+    },
+    {
+      "source_id": "T10",
+      "question": 5,
+      "task": "Reason from relevant rate exposure",
+      "original_pages": [
+        2,
+        3
+      ],
+      "reference": "source-T10.pdf#page=2"
+    },
+    {
+      "source_id": "T10",
+      "question": 6,
+      "task": "Comparative advantage and counterparty credit risk",
+      "original_pages": [
+        3,
+        4
+      ],
+      "reference": "source-T10.pdf#page=3"
+    },
+    {
+      "source_id": "T10",
+      "question": 7,
+      "task": "Off-market fixed rate and upfront price",
+      "original_pages": [
+        4,
+        5
+      ],
+      "reference": "source-T10.pdf#page=4"
+    },
+    {
+      "source_id": "T10",
+      "question": 8,
+      "task": "Fair 18-month swap rate from a zero curve",
+      "original_pages": [
+        5
+      ],
+      "reference": "source-T10.pdf#page=5"
+    },
+    {
+      "source_id": "T10",
+      "question": 9,
+      "task": "Post-reset fixed and floating legs and who pays upfront",
+      "original_pages": [
+        5,
+        6,
+        7
+      ],
+      "reference": "source-T10.pdf#page=5"
+    },
+    {
+      "source_id": "T11",
+      "question": 1,
+      "task": "Read the left tail and its area",
+      "original_pages": [
+        1
+      ],
+      "reference": "source-T11.pdf#page=1"
+    },
+    {
+      "source_id": "T11",
+      "question": 2,
+      "task": "Interpret VaR",
+      "original_pages": [
+        2
+      ],
+      "reference": "source-T11.pdf#page=2"
+    },
+    {
+      "source_id": "T11",
+      "question": 3,
+      "task": "Interpret expected shortfall",
+      "original_pages": [
+        2
+      ],
+      "reference": "source-T11.pdf#page=2"
+    },
+    {
+      "source_id": "T11",
+      "question": 4,
+      "task": "Simulate and order current-portfolio P&L",
+      "original_pages": [
+        3
+      ],
+      "reference": "source-T11.pdf#page=3"
+    },
+    {
+      "source_id": "T11",
+      "question": 5,
+      "task": "Historical VaR from a short price series",
+      "original_pages": [
+        3,
+        4
+      ],
+      "reference": "source-T11.pdf#page=3"
+    },
+    {
+      "source_id": "T11",
+      "question": 6,
+      "task": "Five-day portfolio scenario and fractional tail",
+      "original_pages": [
+        4,
+        5
+      ],
+      "reference": "source-T11.pdf#page=4"
+    },
+    {
+      "source_id": "T11",
+      "question": 7,
+      "task": "Parametric one-asset tail calculations",
+      "original_pages": [
+        5
+      ],
+      "reference": "source-T11.pdf#page=5"
+    },
+    {
+      "source_id": "T11",
+      "question": 8,
+      "task": "Scale a one-asset parametric result",
+      "original_pages": [
+        5,
+        6
+      ],
+      "reference": "source-T11.pdf#page=5"
+    },
+    {
+      "source_id": "T11",
+      "question": 9,
+      "task": "Portfolio covariance, horizon and diversification",
+      "original_pages": [
+        6,
+        7,
+        8
+      ],
+      "reference": "source-T11.pdf#page=6"
+    },
+    {
+      "source_id": "T11",
+      "question": 10,
+      "task": "Historical versus parametric assumptions",
+      "original_pages": [
+        8
+      ],
+      "reference": "source-T11.pdf#page=8"
+    },
+    {
+      "source_id": "T11",
+      "question": 11,
+      "task": "Back-test expected and observed exceptions",
+      "original_pages": [
+        8,
+        9,
+        10
+      ],
+      "reference": "source-T11.pdf#page=8"
+    },
+    {
+      "source_id": "T11",
+      "question": 12,
+      "task": "Three-asset variance-covariance VaR and ES",
+      "original_pages": [
+        10,
+        11,
+        12
+      ],
+      "reference": "source-T11.pdf#page=10"
+    }
+  ]
+}

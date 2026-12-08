@@ -1,0 +1,15 @@
+# Calculation conventions
+
+| Setup | Check |
+|---|---|
+| Units and discounting | Use annual rates and volatilities as decimals, months divided by 12, and $e^{-r_i t_i}$ for continuously compounded spot rates. Use the actual accrual fraction $d$ when turning swap APRs into coupons. [F26 p. 1](source-F26.pdf#page=1) · [L02 pp. 71–72](source-L02.pdf#page=2) |
+| Portfolio Greeks | Multiply per-unit exposures by signed quantities. Multiply by the contract size if specified. Treat a supplied portfolio exposure as already aggregated. Solve gamma and vega with options before delta with shares. [L12 pp. 13–15](source-L12.pdf#page=8) · [E26 pp. 2–3](source-E26.pdf#page=2) |
+| Profit and payoff | At expiry, add signed cash flows across legs. Under the course's graph convention, profit subtracts the net initial package cost. A negative net cost is an initial cash receipt. [L06 pp. 40–42](source-L06.pdf#page=22) · [E26 pp. 4–6](source-E26.pdf#page=4) |
+| Option trees | Use $\Delta t=T/n$, branch probabilities $p$ and $1-p$, and discount each step. Keep relevant histories distinct even at equal prices. Compare exercise and continuation for American contracts. [F26 p. 1](source-F26.pdf#page=1) · [L12 pp. 32–34, 36](source-L12.pdf#page=25) · [E26 pp. 7–8](source-E26.pdf#page=7) |
+| CDS valuation | $p_i$ is unconditional interval default, $s_i$ is survival through $t_i$, and $k$ is the contractual annual spread. The buyer pays upfront for positive $f$ and receives for negative $f$. [F26 p. 1](source-F26.pdf#page=1) · [E26 pp. 9–10](source-E26.pdf#page=9) |
+| Interest rate swap | Course quoting convention is $f=F-V_{\mathrm{fixed}}$ from the fixed payer's side immediately after a reset/payment. A positive $f$ is paid by the fixed payer. Reverse the cash direction for the floating payer. [F26 p. 1](source-F26.pdf#page=1) · [L10 pp. 49–51](source-L10.pdf#page=17) · [T10 pp. 5–7](source-T10.pdf#page=5) |
+| VaR and ES | State dollar losses as positive magnitudes. Historical VaR is immediately outside the empirical tail in this course. Parametric $\sqrt{n}$ scaling uses independent, identically distributed zero-mean normal daily returns. [L12 pp. 55–60](source-L12.pdf#page=44) · [E26 pp. 11–13](source-E26.pdf#page=11) |
+
+The symbol $p$ in a tree is an up probability. The $p_i$ in a CDS is an unconditional default probability. The $d$ in a tree is a down multiplier. The $d$ in a swap formula is the accrual interval in years. $N(\cdot)$ is the standard normal CDF and $N'(\cdot)$ is its density. When a question supplies a normal-lookup value or specified rounding, use it. [F26 p. 1](source-F26.pdf#page=1) · [E26 pp. 2, 7, 9, 12](source-E26.pdf#page=2)
+
+Carry guard digits through discounting, $k_0$, $p$ and portfolio volatility. Use the question's requested precision for the final figure. For a long/short trade or cash direction, report both the magnitude and the direction named in the question. [E26 pp. 2–3, 7, 9–10, 12–13](source-E26.pdf#page=2) · [T10 pp. 4–7](source-T10.pdf#page=4)
